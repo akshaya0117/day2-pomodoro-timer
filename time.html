@@ -1,23 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pomodoro Timer</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="container">
-        <h1>Pomodoro Timer</h1>
-        <div id="timer">25:00</div>
-        <div class="buttons">
-            <button id="startBtn">Start</button>
-            <button id="pauseBtn">Pause</button>
-            <button id="resetBtn">Reset</button>
-        </div>
-        <div id="status">Work Time 🍅</div>
+  <main class="container" role="application" aria-label="Pomodoro Timer">
+    <h1>Pomodoro Timer</h1>
+
+    <div id="timer" aria-live="polite" aria-atomic="true">25:00</div>
+
+    <div class="buttons" role="group" aria-label="Timer controls">
+      <button id="startBtn" type="button" aria-label="Start timer">Start</button>
+      <button id="pauseBtn" type="button" aria-label="Pause timer">Pause</button>
+      <button id="resetBtn" type="button" aria-label="Reset timer">Reset</button>
     </div>
 
-    <script src="script.js"></script>
+    <div id="status" aria-live="polite" aria-atomic="true">Work Time 🍅</div>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
