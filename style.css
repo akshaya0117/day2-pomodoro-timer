@@ -22,6 +22,7 @@ html, body {
 }
 
 body {
+<<<<<<< HEAD
   margin: 0;
   font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
   color: var(--text-light);
@@ -38,6 +39,17 @@ body {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
+=======
+    font-family: Arial, sans-serif;
+    background: var(--text-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: var(--text-light);
+    overflow: hidden;
+>>>>>>> 79db3f0 (2nd commit)
 }
 
 .container {
